@@ -9,5 +9,5 @@ Tested Minecraft Versions:
 
 lightweight Custom MOTD plugin. If you face any issues pls feel free to contact me at discord tha_YT#6021
 
-**CLICK THE LINK DOWN BELOW FOR PLUGIN CONFIG**
+**CLICK THE LINK FOR PLUGIN CONFIG**
 https://pastebin.com/VvbYJuhW
